@@ -58,6 +58,8 @@ On first setup, Odysseus creates an admin account (`admin` unless
 For Docker installs, the same line is in `docker compose logs odysseus`.
 Use that for the first login, then change it in **Settings**.
 
+> **About this fork:** `odysseus-AgENT` is Krishna-kumar-1's fork of [pewdiepie-archdaemon/odysseus](https://github.com/pewdiepie-archdaemon/odysseus) (via arcahyadi/odysseus), kept for self-hosted AI workspace experimentation — agent tooling, MCP servers, memory/skills, and model routing in support of an AI-assisted 3D animation pipeline. Upstream features, docs, and the AGPL-3.0 licence apply as documented below; clone this fork with `git clone https://github.com/Krishna-kumar-1/odysseus-AgENT.git`.
+
 Contributing? See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, testing, and
 pull request guidelines.
 
